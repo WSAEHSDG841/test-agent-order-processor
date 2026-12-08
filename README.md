@@ -4,7 +4,7 @@
 
 **GitHub：** https://github.com/WSAEHSDG841/test-agent-order-processor
 
-## 一键复现（推荐）
+## 一键复现
 
 Windows：
 
@@ -42,7 +42,7 @@ $env:TEST_AGENT_API_KEY="your_key"
 python -m agent --planner llm
 ```
 
-## 示例结果（本机已跑通）
+## 示例结果
 
 | 方法 | 行覆盖 | 植入 Bug |
 |---|---:|---:|
@@ -72,6 +72,4 @@ run_demo.bat/.sh 一键复现
 - 复用：课程 SUT、pytest、coverage、可选 OpenAI SDK  
 - 本人：ReAct 闭环、覆盖引导、缺陷预言、消融/改进/变异与报告
 
-## 报告
 
-`reports/陈珉玥-24336016-选题1-测试Agent工作报告.docx`
