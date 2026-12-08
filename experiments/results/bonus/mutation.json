@@ -1,0 +1,55 @@
+{
+  "mutants": [
+    "member_discount_off",
+    "shipping_threshold",
+    "stock_check_off",
+    "empty_items_bypass"
+  ],
+  "suites": {
+    "Agent_suite": {
+      "inherent_failures_on_original": 2,
+      "killed": [
+        "member_discount_off",
+        "shipping_threshold",
+        "stock_check_off",
+        "empty_items_bypass"
+      ],
+      "survived": [],
+      "mutation_score": 1.0
+    },
+    "B1_initial": {
+      "inherent_failures_on_original": 0,
+      "killed": [],
+      "survived": [
+        "member_discount_off",
+        "shipping_threshold",
+        "stock_check_off",
+        "empty_items_bypass"
+      ],
+      "mutation_score": 0.0
+    },
+    "B2_manual": {
+      "inherent_failures_on_original": 0,
+      "killed": [
+        "member_discount_off",
+        "shipping_threshold",
+        "stock_check_off",
+        "empty_items_bypass"
+      ],
+      "survived": [],
+      "mutation_score": 1.0
+    },
+    "B3_oneshot_like": {
+      "inherent_failures_on_original": 0,
+      "killed": [
+        "shipping_threshold",
+        "empty_items_bypass"
+      ],
+      "survived": [
+        "member_discount_off",
+        "stock_check_off"
+      ],
+      "mutation_score": 0.5
+    }
+  }
+}

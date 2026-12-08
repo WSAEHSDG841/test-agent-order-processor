@@ -1,0 +1,20 @@
+{
+  "ablation": {
+    "oneshot_cover": 82.0,
+    "iterative_cover": 98.0,
+    "oneshot_bugs": 0,
+    "iterative_bugs": 2
+  },
+  "improvement": {
+    "before_cover": 96.0,
+    "after_cover": 98.0,
+    "delta_cover": 2.0
+  },
+  "mutation_scores": {
+    "Agent_suite": 1.0,
+    "B1_initial": 0.0,
+    "B2_manual": 1.0,
+    "B3_oneshot_like": 0.5
+  },
+  "implanted_bug_detect_rate": 1.0
+}

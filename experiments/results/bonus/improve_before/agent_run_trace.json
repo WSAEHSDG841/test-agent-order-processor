@@ -1,0 +1,573 @@
+[
+  {
+    "step": 0,
+    "thought": "V0：分析 SUT。",
+    "tool": "analyze_sut_structure",
+    "args": {},
+    "observation": {
+      "structure": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\sut\\order_processor.py",
+        "functions": [
+          {
+            "name": "process_order",
+            "lineno": 26,
+            "end_lineno": 146,
+            "args": [
+              "order_details"
+            ],
+            "docstring": "处理一笔电商订单。\n\nArgs:\n    order_details (dict): 包含订单所有信息的字典。\n\nReturns:\n    dict: 包含处理结果的字典。"
+          }
+        ],
+        "modules": [
+          {
+            "id": 1,
+            "title": "输入验证"
+          },
+          {
+            "id": 2,
+            "title": "商品处理与库存检查"
+          },
+          {
+            "id": 3,
+            "title": "折扣计算"
+          },
+          {
+            "id": 4,
+            "title": "运费计算"
+          },
+          {
+            "id": 5,
+            "title": "生成最终账单"
+          }
+        ],
+        "branches": [
+          {
+            "lineno": 45,
+            "code": "if not isinstance(order_details, dict) or \\"
+          },
+          {
+            "lineno": 48,
+            "code": "if not isinstance(order_details[\"is_weekday\"], bool):"
+          },
+          {
+            "lineno": 52,
+            "code": "if not isinstance(items, list) or not items:"
+          },
+          {
+            "lineno": 68,
+            "code": "for product_id, quantity in items:"
+          },
+          {
+            "lineno": 70,
+            "code": "if not (isinstance(product_id, str) and isinstance(quantity, int) and quantity > 0):"
+          },
+          {
+            "lineno": 74,
+            "code": "if not product:"
+          },
+          {
+            "lineno": 78,
+            "code": "if product[\"stock\"] < quantity:"
+          },
+          {
+            "lineno": 86,
+            "code": "if error_messages:"
+          },
+          {
+            "lineno": 101,
+            "code": "if coupon_code and coupon_code in COUPON_DATABASE:"
+          },
+          {
+            "lineno": 103,
+            "code": "if coupon[\"type\"] == \"fixed\":"
+          },
+          {
+            "lineno": 105,
+            "code": "elif coupon[\"type\"] == \"percent\":"
+          },
+          {
+            "lineno": 106,
+            "code": "if len(order_details[\"items\"]) > 1 and subtotal > 50.0:"
+          },
+          {
+            "lineno": 111,
+            "code": "if is_member and subtotal > 100.0 and is_weekday:"
+          },
+          {
+            "lineno": 115,
+            "code": "if total_after_discount < 0:"
+          },
+          {
+            "lineno": 127,
+            "code": "if total_after_discount >= 200.0 or city in [\"Guangzhou\", \"Shenzhen\"]:"
+          }
+        ],
+        "constants": {
+          "PRODUCT_DATABASE": [
+            "P001",
+            "P002",
+            "P003"
+          ],
+          "COUPON_DATABASE": [
+            "SAVE10",
+            "HALFPRICE"
+          ]
+        }
+      },
+      "line_count": 146
+    },
+    "elapsed_sec": 0.0009946823120117188
+  },
+  {
+    "step": 1,
+    "thought": "V0：bootstrap。",
+    "tool": "write_and_run",
+    "args": {},
+    "observation": {
+      "returncode": 0,
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "collected": 1,
+      "coverage": {
+        "statements": 50,
+        "missed": 12,
+        "cover_pct": 76.0,
+        "missing_lines": [
+          47,
+          49,
+          53,
+          71,
+          75,
+          76,
+          79,
+          80,
+          87,
+          104,
+          112,
+          116
+        ],
+        "raw": "order_processor.py      50     12    76%   47, 49, 53, 71, 75-76, 79-80, 87, 104, 112, 116"
+      },
+      "failing_cases": [],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+        "bytes": 1357
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou"
+      ]
+    },
+    "elapsed_sec": 0.5402686595916748
+  },
+  {
+    "step": 2,
+    "thought": "V0 选择 Insufficient_Stock",
+    "tool": "write_and_run",
+    "args": {
+      "added": "Insufficient_Stock"
+    },
+    "observation": {
+      "returncode": 0,
+      "passed": 2,
+      "failed": 0,
+      "errors": 0,
+      "collected": 2,
+      "coverage": {
+        "statements": 50,
+        "missed": 9,
+        "cover_pct": 82.0,
+        "missing_lines": [
+          47,
+          49,
+          53,
+          71,
+          75,
+          76,
+          104,
+          112,
+          116
+        ],
+        "raw": "order_processor.py      50      9    82%   47, 49, 53, 71, 75-76, 104, 112, 116"
+      },
+      "failing_cases": [],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+        "bytes": 1619
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou",
+        "Insufficient_Stock"
+      ]
+    },
+    "elapsed_sec": 0.524529218673706
+  },
+  {
+    "step": 3,
+    "thought": "V0 选择 Product_Not_Found",
+    "tool": "write_and_run",
+    "args": {
+      "added": "Product_Not_Found"
+    },
+    "observation": {
+      "returncode": 0,
+      "passed": 3,
+      "failed": 0,
+      "errors": 0,
+      "collected": 3,
+      "coverage": {
+        "statements": 50,
+        "missed": 7,
+        "cover_pct": 86.0,
+        "missing_lines": [
+          47,
+          49,
+          53,
+          71,
+          104,
+          112,
+          116
+        ],
+        "raw": "order_processor.py      50      7    86%   47, 49, 53, 71, 104, 112, 116"
+      },
+      "failing_cases": [],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+        "bytes": 1873
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou",
+        "Insufficient_Stock",
+        "Product_Not_Found"
+      ]
+    },
+    "elapsed_sec": 0.502476692199707
+  },
+  {
+    "step": 4,
+    "thought": "V0 选择 Fixed_Coupon_Pay_Shipping",
+    "tool": "write_and_run",
+    "args": {
+      "added": "Fixed_Coupon_Pay_Shipping"
+    },
+    "observation": {
+      "returncode": 0,
+      "passed": 4,
+      "failed": 0,
+      "errors": 0,
+      "collected": 4,
+      "coverage": {
+        "statements": 50,
+        "missed": 6,
+        "cover_pct": 88.0,
+        "missing_lines": [
+          47,
+          49,
+          53,
+          71,
+          112,
+          116
+        ],
+        "raw": "order_processor.py      50      6    88%   47, 49, 53, 71, 112, 116"
+      },
+      "failing_cases": [],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+        "bytes": 2182
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou",
+        "Insufficient_Stock",
+        "Product_Not_Found",
+        "Fixed_Coupon_Pay_Shipping"
+      ]
+    },
+    "elapsed_sec": 0.5120253562927246
+  },
+  {
+    "step": 5,
+    "thought": "V0 选择 Member_Exclusive_Discount",
+    "tool": "write_and_run",
+    "args": {
+      "added": "Member_Exclusive_Discount"
+    },
+    "observation": {
+      "returncode": 0,
+      "passed": 5,
+      "failed": 0,
+      "errors": 0,
+      "collected": 5,
+      "coverage": {
+        "statements": 50,
+        "missed": 5,
+        "cover_pct": 90.0,
+        "missing_lines": [
+          47,
+          49,
+          53,
+          71,
+          116
+        ],
+        "raw": "order_processor.py      50      5    90%   47, 49, 53, 71, 116"
+      },
+      "failing_cases": [],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+        "bytes": 2488
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou",
+        "Insufficient_Stock",
+        "Product_Not_Found",
+        "Fixed_Coupon_Pay_Shipping",
+        "Member_Exclusive_Discount"
+      ]
+    },
+    "elapsed_sec": 0.5010833740234375
+  },
+  {
+    "step": 6,
+    "thought": "V0 选择 Invalid_Order_NotDict",
+    "tool": "write_and_run",
+    "args": {
+      "added": "Invalid_Order_NotDict"
+    },
+    "observation": {
+      "returncode": 0,
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "collected": 6,
+      "coverage": {
+        "statements": 50,
+        "missed": 4,
+        "cover_pct": 92.0,
+        "missing_lines": [
+          49,
+          53,
+          71,
+          116
+        ],
+        "raw": "order_processor.py      50      4    92%   49, 53, 71, 116"
+      },
+      "failing_cases": [],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+        "bytes": 2605
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou",
+        "Insufficient_Stock",
+        "Product_Not_Found",
+        "Fixed_Coupon_Pay_Shipping",
+        "Member_Exclusive_Discount",
+        "Invalid_Order_NotDict"
+      ]
+    },
+    "elapsed_sec": 0.5067000389099121
+  },
+  {
+    "step": 7,
+    "thought": "V0 选择 Is_Weekday_Not_Boolean",
+    "tool": "write_and_run",
+    "args": {
+      "added": "Is_Weekday_Not_Boolean"
+    },
+    "observation": {
+      "returncode": 0,
+      "passed": 7,
+      "failed": 0,
+      "errors": 0,
+      "collected": 7,
+      "coverage": {
+        "statements": 50,
+        "missed": 3,
+        "cover_pct": 94.0,
+        "missing_lines": [
+          53,
+          71,
+          116
+        ],
+        "raw": "order_processor.py      50      3    94%   53, 71, 116"
+      },
+      "failing_cases": [],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+        "bytes": 2869
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou",
+        "Insufficient_Stock",
+        "Product_Not_Found",
+        "Fixed_Coupon_Pay_Shipping",
+        "Member_Exclusive_Discount",
+        "Invalid_Order_NotDict",
+        "Is_Weekday_Not_Boolean"
+      ]
+    },
+    "elapsed_sec": 0.499530553817749
+  },
+  {
+    "step": 8,
+    "thought": "V0 选择 Empty_Items_List",
+    "tool": "write_and_run",
+    "args": {
+      "added": "Empty_Items_List"
+    },
+    "observation": {
+      "returncode": 0,
+      "passed": 8,
+      "failed": 0,
+      "errors": 0,
+      "collected": 8,
+      "coverage": {
+        "statements": 50,
+        "missed": 2,
+        "cover_pct": 96.0,
+        "missing_lines": [
+          71,
+          116
+        ],
+        "raw": "order_processor.py      50      2    96%   71, 116"
+      },
+      "failing_cases": [],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+        "bytes": 3123
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou",
+        "Insufficient_Stock",
+        "Product_Not_Found",
+        "Fixed_Coupon_Pay_Shipping",
+        "Member_Exclusive_Discount",
+        "Invalid_Order_NotDict",
+        "Is_Weekday_Not_Boolean",
+        "Empty_Items_List"
+      ]
+    },
+    "elapsed_sec": 0.5175216197967529
+  },
+  {
+    "step": 9,
+    "thought": "V0 选择 Bug1_Percent_Coupon_Single_Item",
+    "tool": "write_and_run",
+    "args": {
+      "added": "Bug1_Percent_Coupon_Single_Item"
+    },
+    "observation": {
+      "returncode": 1,
+      "passed": 8,
+      "failed": 1,
+      "errors": 0,
+      "collected": 9,
+      "coverage": {
+        "statements": 50,
+        "missed": 2,
+        "cover_pct": 96.0,
+        "missing_lines": [
+          71,
+          116
+        ],
+        "raw": "order_processor.py      50      2    96%   71, 116"
+      },
+      "failing_cases": [
+        {
+          "case_id": "Bug1_Percent_Coupon_Single_Item",
+          "detail": "assertion failed"
+        }
+      ],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+        "bytes": 3444
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou",
+        "Insufficient_Stock",
+        "Product_Not_Found",
+        "Fixed_Coupon_Pay_Shipping",
+        "Member_Exclusive_Discount",
+        "Invalid_Order_NotDict",
+        "Is_Weekday_Not_Boolean",
+        "Empty_Items_List",
+        "Bug1_Percent_Coupon_Single_Item"
+      ]
+    },
+    "elapsed_sec": 0.5289211273193359
+  },
+  {
+    "step": 10,
+    "thought": "V0 选择 Bug2_Member_Overwrites_Coupon",
+    "tool": "write_and_run",
+    "args": {
+      "added": "Bug2_Member_Overwrites_Coupon"
+    },
+    "observation": {
+      "returncode": 1,
+      "passed": 8,
+      "failed": 2,
+      "errors": 0,
+      "collected": 10,
+      "coverage": {
+        "statements": 50,
+        "missed": 2,
+        "cover_pct": 96.0,
+        "missing_lines": [
+          71,
+          116
+        ],
+        "raw": "order_processor.py      50      2    96%   71, 116"
+      },
+      "failing_cases": [
+        {
+          "case_id": "Bug1_Percent_Coupon_Single_Item",
+          "detail": "assertion failed"
+        },
+        {
+          "case_id": "Bug2_Member_Overwrites_Coupon",
+          "detail": "assertion failed"
+        }
+      ],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+        "bytes": 3759
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou",
+        "Insufficient_Stock",
+        "Product_Not_Found",
+        "Fixed_Coupon_Pay_Shipping",
+        "Member_Exclusive_Discount",
+        "Invalid_Order_NotDict",
+        "Is_Weekday_Not_Boolean",
+        "Empty_Items_List",
+        "Bug1_Percent_Coupon_Single_Item",
+        "Bug2_Member_Overwrites_Coupon"
+      ]
+    },
+    "elapsed_sec": 0.5267016887664795
+  },
+  {
+    "step": 11,
+    "thought": "V0 结束。",
+    "tool": "finalize",
+    "args": {
+      "cover_pct": 96.0,
+      "missing_lines": [
+        71,
+        116
+      ],
+      "version": "v0"
+    },
+    "observation": {
+      "status": "finalized",
+      "cover_pct": 96.0,
+      "missing_lines": [
+        71,
+        116
+      ],
+      "version": "v0"
+    },
+    "elapsed_sec": 0.0
+  }
+]

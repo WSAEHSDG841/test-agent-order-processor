@@ -1,0 +1,204 @@
+[
+  {
+    "step": 0,
+    "thought": "消融对照：仅分析上下文，不根据后续覆盖率迭代。",
+    "tool": "analyze_sut_structure",
+    "args": {},
+    "observation": {
+      "structure": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\sut\\order_processor.py",
+        "functions": [
+          {
+            "name": "process_order",
+            "lineno": 26,
+            "end_lineno": 146,
+            "args": [
+              "order_details"
+            ],
+            "docstring": "处理一笔电商订单。\n\nArgs:\n    order_details (dict): 包含订单所有信息的字典。\n\nReturns:\n    dict: 包含处理结果的字典。"
+          }
+        ],
+        "modules": [
+          {
+            "id": 1,
+            "title": "输入验证"
+          },
+          {
+            "id": 2,
+            "title": "商品处理与库存检查"
+          },
+          {
+            "id": 3,
+            "title": "折扣计算"
+          },
+          {
+            "id": 4,
+            "title": "运费计算"
+          },
+          {
+            "id": 5,
+            "title": "生成最终账单"
+          }
+        ],
+        "branches": [
+          {
+            "lineno": 45,
+            "code": "if not isinstance(order_details, dict) or \\"
+          },
+          {
+            "lineno": 48,
+            "code": "if not isinstance(order_details[\"is_weekday\"], bool):"
+          },
+          {
+            "lineno": 52,
+            "code": "if not isinstance(items, list) or not items:"
+          },
+          {
+            "lineno": 68,
+            "code": "for product_id, quantity in items:"
+          },
+          {
+            "lineno": 70,
+            "code": "if not (isinstance(product_id, str) and isinstance(quantity, int) and quantity > 0):"
+          },
+          {
+            "lineno": 74,
+            "code": "if not product:"
+          },
+          {
+            "lineno": 78,
+            "code": "if product[\"stock\"] < quantity:"
+          },
+          {
+            "lineno": 86,
+            "code": "if error_messages:"
+          },
+          {
+            "lineno": 101,
+            "code": "if coupon_code and coupon_code in COUPON_DATABASE:"
+          },
+          {
+            "lineno": 103,
+            "code": "if coupon[\"type\"] == \"fixed\":"
+          },
+          {
+            "lineno": 105,
+            "code": "elif coupon[\"type\"] == \"percent\":"
+          },
+          {
+            "lineno": 106,
+            "code": "if len(order_details[\"items\"]) > 1 and subtotal > 50.0:"
+          },
+          {
+            "lineno": 111,
+            "code": "if is_member and subtotal > 100.0 and is_weekday:"
+          },
+          {
+            "lineno": 115,
+            "code": "if total_after_discount < 0:"
+          },
+          {
+            "lineno": 127,
+            "code": "if total_after_discount >= 200.0 or city in [\"Guangzhou\", \"Shenzhen\"]:"
+          }
+        ],
+        "constants": {
+          "PRODUCT_DATABASE": [
+            "P001",
+            "P002",
+            "P003"
+          ],
+          "COUPON_DATABASE": [
+            "SAVE10",
+            "HALFPRICE"
+          ]
+        }
+      },
+      "line_count": 146
+    },
+    "elapsed_sec": 0.0010051727294921875
+  },
+  {
+    "step": 1,
+    "thought": "一次性写入前 5 条 behavior 用例（无执行反馈迭代）。",
+    "tool": "write_and_run",
+    "args": {
+      "mode": "oneshot",
+      "k": 5
+    },
+    "observation": {
+      "returncode": 0,
+      "passed": 5,
+      "failed": 0,
+      "errors": 0,
+      "collected": 5,
+      "coverage": {
+        "statements": 50,
+        "missed": 9,
+        "cover_pct": 82.0,
+        "missing_lines": [
+          71,
+          75,
+          76,
+          79,
+          80,
+          87,
+          104,
+          112,
+          116
+        ],
+        "raw": "order_processor.py      50      9    82%   71, 75-76, 79-80, 87, 104, 112, 116"
+      },
+      "failing_cases": [],
+      "write": {
+        "path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\ablation_oneshot\\test_gen.py",
+        "bytes": 2166
+      },
+      "selected_ids": [
+        "Init_MultiItem_HalfPrice_Guangzhou",
+        "Invalid_Order_NotDict",
+        "Missing_Required_Fields",
+        "Is_Weekday_Not_Boolean",
+        "Empty_Items_List"
+      ]
+    },
+    "elapsed_sec": 0.5093371868133545
+  },
+  {
+    "step": 2,
+    "thought": "单次生成已完成，直接终止（消融：关闭迭代修复）。",
+    "tool": "finalize",
+    "args": {
+      "cover_pct": 82.0,
+      "missing_lines": [
+        71,
+        75,
+        76,
+        79,
+        80,
+        87,
+        104,
+        112,
+        116
+      ],
+      "mode": "oneshot"
+    },
+    "observation": {
+      "status": "finalized",
+      "cover_pct": 82.0,
+      "missing_lines": [
+        71,
+        75,
+        76,
+        79,
+        80,
+        87,
+        104,
+        112,
+        116
+      ],
+      "mode": "oneshot"
+    },
+    "elapsed_sec": 0.0
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "elapsed_sec": 5.161,
+  "steps": 12,
+  "selected_ids": [
+    "Init_MultiItem_HalfPrice_Guangzhou",
+    "Insufficient_Stock",
+    "Product_Not_Found",
+    "Fixed_Coupon_Pay_Shipping",
+    "Member_Exclusive_Discount",
+    "Invalid_Order_NotDict",
+    "Is_Weekday_Not_Boolean",
+    "Empty_Items_List",
+    "Bug1_Percent_Coupon_Single_Item",
+    "Bug2_Member_Overwrites_Coupon"
+  ],
+  "coverage": {
+    "statements": 50,
+    "missed": 2,
+    "cover_pct": 96.0,
+    "missing_lines": [
+      71,
+      116
+    ],
+    "raw": "order_processor.py      50      2    96%   71, 116"
+  },
+  "passed": 8,
+  "failed": 2,
+  "collected": 10,
+  "bugs_detected": [
+    "Bug1_Percent_Coupon_Single_Item",
+    "Bug2_Member_Overwrites_Coupon"
+  ],
+  "bug_detect_count": 2,
+  "final": {
+    "cover_pct": 96.0,
+    "missing_lines": [
+      71,
+      116
+    ],
+    "version": "v0"
+  },
+  "test_path": "D:\\桌面文件\\软件测试\\理论大作业\\experiments\\results\\bonus\\improve_before\\test_gen.py",
+  "planner": "FlawedEarlyExitPlanner"
+}

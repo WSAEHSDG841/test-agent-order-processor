@@ -1,0 +1,19 @@
+{
+  "known_bugs": [
+    {
+      "id": "Bug1",
+      "desc": "百分比券要求 len(items)>1，单商品不生效",
+      "detected": true
+    },
+    {
+      "id": "Bug2",
+      "desc": "会员折扣赋值覆盖优惠券折扣",
+      "detected": true
+    }
+  ],
+  "detected_ids": [
+    "Bug1_Percent_Coupon_Single_Item",
+    "Bug2_Member_Overwrites_Coupon"
+  ],
+  "detect_rate": 1.0
+}

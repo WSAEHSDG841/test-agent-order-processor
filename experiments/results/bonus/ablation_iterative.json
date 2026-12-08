@@ -1,0 +1,35 @@
+{
+  "name": "Ablation_iterative",
+  "elapsed_sec": 6.2,
+  "steps": 13,
+  "selected_ids": [
+    "Init_MultiItem_HalfPrice_Guangzhou",
+    "Insufficient_Stock",
+    "Product_Not_Found",
+    "Fixed_Coupon_Pay_Shipping",
+    "Member_Exclusive_Discount",
+    "Invalid_Order_NotDict",
+    "Is_Weekday_Not_Boolean",
+    "Empty_Items_List",
+    "Invalid_Item_Quantity",
+    "Bug1_Percent_Coupon_Single_Item",
+    "Bug2_Member_Overwrites_Coupon"
+  ],
+  "coverage": {
+    "statements": 50,
+    "missed": 1,
+    "cover_pct": 98.0,
+    "missing_lines": [
+      116
+    ],
+    "raw": "order_processor.py      50      1    98%   116"
+  },
+  "passed": 9,
+  "failed": 2,
+  "collected": 11,
+  "bugs_detected": [
+    "Bug1_Percent_Coupon_Single_Item",
+    "Bug2_Member_Overwrites_Coupon"
+  ],
+  "bug_detect_count": 2
+}
