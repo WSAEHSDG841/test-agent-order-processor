@@ -128,7 +128,7 @@ def main():
         "题目：面向订单处理系统的自主测试 Agent 设计与实验评估",
         "姓名：陈珉玥",
         "学号：24336016",
-        "GitHub（公开仓库）：提交前填写真实 URL",
+        "GitHub（公开仓库）：https://github.com/WSAEHSDG841/test-agent-order-processor",
         "日期：2026年12月",
     ]:
         add_para(doc, line, align=WD_ALIGN_PARAGRAPH.CENTER, first_indent=False)
@@ -169,7 +169,7 @@ def main():
     add_heading_cn(doc, "4 Agent 设计与实现", 1)
     add_para(
         doc,
-        "GitHub 公开仓库链接（评分硬性要求，无链接本大项计 0 分）：请在推送后将真实 URL 填写于此，例如 https://github.com/<user>/test-agent-order-processor 。",
+        "GitHub 公开仓库链接：https://github.com/WSAEHSDG841/test-agent-order-processor （Public）。",
         first_indent=True,
     )
     add_heading_cn(doc, "4.1 复用与本人工作", 2)

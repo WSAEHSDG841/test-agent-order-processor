@@ -2,6 +2,8 @@
 
 姓名：陈珉玥 · 学号：24336016 · 《软件测试》理论大作业选题 1
 
+**GitHub：** https://github.com/WSAEHSDG841/test-agent-order-processor
+
 ## 一键复现（推荐）
 
 Windows：
