@@ -23,7 +23,7 @@
       ],
       "bugs_detected": [],
       "bug_detect_count": 0,
-      "elapsed_sec": 0.576,
+      "elapsed_sec": 0.494,
       "steps": null
     },
     {
@@ -38,7 +38,7 @@
       ],
       "bugs_detected": [],
       "bug_detect_count": 0,
-      "elapsed_sec": 0.568,
+      "elapsed_sec": 0.51,
       "steps": null
     },
     {
@@ -67,7 +67,7 @@
       ],
       "bugs_detected": [],
       "bug_detect_count": 0,
-      "elapsed_sec": 0.612,
+      "elapsed_sec": 0.483,
       "steps": null
     },
     {
@@ -85,7 +85,7 @@
         "Bug2_Member_Overwrites_Coupon"
       ],
       "bug_detect_count": 2,
-      "elapsed_sec": 6.068,
+      "elapsed_sec": 5.57,
       "steps": 13
     }
   ],
@@ -118,9 +118,9 @@
       },
       "failing_cases": [],
       "name": "B1_initial",
-      "elapsed_sec": 0.576,
+      "elapsed_sec": 0.494,
       "test_path": "D:\\桌面文件\\软件测试\\理论大作业\\baselines\\test_baseline_initial.py",
-      "stdout_tail": ".                                                                        [100%]\n=============================== tests coverage ================================\n_______________ coverage: platform win32, python 3.12.5-final-0 _______________\n\nName                 Stmts   Miss  Cover   Missing\n--------------------------------------------------\norder_processor.py      50     12    76%   47, 49, 53, 71, 75-76, 79-80, 87, 104, 112, 116\n--------------------------------------------------\nTOTAL                   50     12    76%\n1 passed in 0.04s\n",
+      "stdout_tail": ".                                                                        [100%]\n=============================== tests coverage ================================\n_______________ coverage: platform win32, python 3.12.5-final-0 _______________\n\nName                 Stmts   Miss  Cover   Missing\n--------------------------------------------------\norder_processor.py      50     12    76%   47, 49, 53, 71, 75-76, 79-80, 87, 104, 112, 116\n--------------------------------------------------\nTOTAL                   50     12    76%\n1 passed in 0.03s\n",
       "stderr_tail": "",
       "bugs_detected": [],
       "bug_detect_count": 0
@@ -142,9 +142,9 @@
       },
       "failing_cases": [],
       "name": "B2_manual_whitebox",
-      "elapsed_sec": 0.568,
+      "elapsed_sec": 0.51,
       "test_path": "D:\\桌面文件\\软件测试\\理论大作业\\baselines\\test_baseline_manual_whitebox.py",
-      "stdout_tail": "...........                                                              [100%]\n=============================== tests coverage ================================\n_______________ coverage: platform win32, python 3.12.5-final-0 _______________\n\nName                 Stmts   Miss  Cover   Missing\n--------------------------------------------------\norder_processor.py      50      1    98%   116\n--------------------------------------------------\nTOTAL                   50      1    98%\n11 passed in 0.05s\n",
+      "stdout_tail": "...........                                                              [100%]\n=============================== tests coverage ================================\n_______________ coverage: platform win32, python 3.12.5-final-0 _______________\n\nName                 Stmts   Miss  Cover   Missing\n--------------------------------------------------\norder_processor.py      50      1    98%   116\n--------------------------------------------------\nTOTAL                   50      1    98%\n11 passed in 0.04s\n",
       "stderr_tail": "",
       "bugs_detected": [],
       "bug_detect_count": 0
@@ -180,7 +180,7 @@
       },
       "failing_cases": [],
       "name": "B3_nofeedback",
-      "elapsed_sec": 0.612,
+      "elapsed_sec": 0.483,
       "test_path": "D:\\桌面文件\\软件测试\\理论大作业\\baselines\\test_baseline_nofeedback.py",
       "stdout_tail": "....                                                                     [100%]\n=============================== tests coverage ================================\n_______________ coverage: platform win32, python 3.12.5-final-0 _______________\n\nName                 Stmts   Miss  Cover   Missing\n--------------------------------------------------\norder_processor.py      50     15    70%   49, 71, 75-76, 79-80, 87, 102-107, 112, 116\n--------------------------------------------------\nTOTAL                   50     15    70%\n4 passed in 0.04s\n",
       "stderr_tail": "",
@@ -189,7 +189,7 @@
     },
     {
       "name": "Agent_local",
-      "elapsed_sec": 6.068,
+      "elapsed_sec": 5.57,
       "steps": 13,
       "coverage": {
         "statements": 50,

@@ -129,6 +129,14 @@ def main() -> None:
     # Chart
     try:
         import matplotlib.pyplot as plt
+        from matplotlib import font_manager
+
+        available = {f.name for f in font_manager.fontManager.ttflist}
+        for name in ("Microsoft YaHei", "SimHei", "SimSun"):
+            if name in available:
+                plt.rcParams["font.sans-serif"] = [name]
+                plt.rcParams["axes.unicode_minus"] = False
+                break
 
         names = [t["name"] for t in table]
         covers = [t["line_cover_pct"] or 0 for t in table]
@@ -136,16 +144,16 @@ def main() -> None:
 
         fig, ax1 = plt.subplots(figsize=(8, 4.2))
         x = range(len(names))
-        bars = ax1.bar(x, covers, color="#3B6D9C", label="Line Coverage %")
-        ax1.set_ylabel("Line Coverage (%)")
+        ax1.bar(x, covers, color="#3B6D9C", label="行覆盖率 %")
+        ax1.set_ylabel("行覆盖率 (%)")
         ax1.set_ylim(0, 105)
         ax1.set_xticks(list(x))
         ax1.set_xticklabels(names, rotation=15, ha="right")
         ax2 = ax1.twinx()
-        ax2.plot(list(x), bugs, color="#C44E52", marker="o", linewidth=2, label="Bugs Detected")
-        ax2.set_ylabel("Bugs Detected")
+        ax2.plot(list(x), bugs, color="#C44E52", marker="o", linewidth=2, label="检出缺陷数")
+        ax2.set_ylabel("检出缺陷数")
         ax2.set_ylim(-0.2, 3)
-        ax1.set_title("Baseline vs TestAgent on order_processor")
+        ax1.set_title("基线 vs TestAgent（order_processor）")
         fig.tight_layout()
         fig.savefig(RESULTS / "comparison_chart.png", dpi=160)
         plt.close(fig)

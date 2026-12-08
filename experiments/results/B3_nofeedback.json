@@ -29,7 +29,7 @@
   },
   "failing_cases": [],
   "name": "B3_nofeedback",
-  "elapsed_sec": 0.612,
+  "elapsed_sec": 0.483,
   "test_path": "D:\\桌面文件\\软件测试\\理论大作业\\baselines\\test_baseline_nofeedback.py",
   "stdout_tail": "....                                                                     [100%]\n=============================== tests coverage ================================\n_______________ coverage: platform win32, python 3.12.5-final-0 _______________\n\nName                 Stmts   Miss  Cover   Missing\n--------------------------------------------------\norder_processor.py      50     15    70%   49, 71, 75-76, 79-80, 87, 102-107, 112, 116\n--------------------------------------------------\nTOTAL                   50     15    70%\n4 passed in 0.04s\n",
   "stderr_tail": "",

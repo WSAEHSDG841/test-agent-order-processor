@@ -116,7 +116,7 @@
       },
       "line_count": 146
     },
-    "elapsed_sec": 0.002001523971557617
+    "elapsed_sec": 0.0
   },
   {
     "step": 1,
@@ -160,7 +160,7 @@
         "Init_MultiItem_HalfPrice_Guangzhou"
       ]
     },
-    "elapsed_sec": 0.5801475048065186
+    "elapsed_sec": 0.49175310134887695
   },
   {
     "step": 2,
@@ -203,7 +203,7 @@
         "Insufficient_Stock"
       ]
     },
-    "elapsed_sec": 0.5647540092468262
+    "elapsed_sec": 0.4864983558654785
   },
   {
     "step": 3,
@@ -245,7 +245,7 @@
         "Product_Not_Found"
       ]
     },
-    "elapsed_sec": 0.5472745895385742
+    "elapsed_sec": 0.4920833110809326
   },
   {
     "step": 4,
@@ -287,7 +287,7 @@
         "Fixed_Coupon_Pay_Shipping"
       ]
     },
-    "elapsed_sec": 0.5088286399841309
+    "elapsed_sec": 0.49094486236572266
   },
   {
     "step": 5,
@@ -329,7 +329,7 @@
         "Member_Exclusive_Discount"
       ]
     },
-    "elapsed_sec": 0.574854850769043
+    "elapsed_sec": 0.524162769317627
   },
   {
     "step": 6,
@@ -371,7 +371,7 @@
         "Invalid_Order_NotDict"
       ]
     },
-    "elapsed_sec": 0.5402617454528809
+    "elapsed_sec": 0.5566773414611816
   },
   {
     "step": 7,
@@ -413,7 +413,7 @@
         "Is_Weekday_Not_Boolean"
       ]
     },
-    "elapsed_sec": 0.5518100261688232
+    "elapsed_sec": 0.5081827640533447
   },
   {
     "step": 8,
@@ -455,7 +455,7 @@
         "Empty_Items_List"
       ]
     },
-    "elapsed_sec": 0.573310136795044
+    "elapsed_sec": 0.4936192035675049
   },
   {
     "step": 9,
@@ -497,7 +497,7 @@
         "Invalid_Item_Quantity"
       ]
     },
-    "elapsed_sec": 0.526085615158081
+    "elapsed_sec": 0.504086971282959
   },
   {
     "step": 10,
@@ -545,7 +545,7 @@
         "Bug1_Percent_Coupon_Single_Item"
       ]
     },
-    "elapsed_sec": 0.55169677734375
+    "elapsed_sec": 0.5068480968475342
   },
   {
     "step": 11,
@@ -598,7 +598,7 @@
         "Bug2_Member_Overwrites_Coupon"
       ]
     },
-    "elapsed_sec": 0.5468792915344238
+    "elapsed_sec": 0.5156288146972656
   },
   {
     "step": 12,

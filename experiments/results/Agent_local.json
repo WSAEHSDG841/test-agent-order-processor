@@ -1,6 +1,6 @@
 {
   "name": "Agent_local",
-  "elapsed_sec": 6.068,
+  "elapsed_sec": 5.57,
   "steps": 13,
   "coverage": {
     "statements": 50,

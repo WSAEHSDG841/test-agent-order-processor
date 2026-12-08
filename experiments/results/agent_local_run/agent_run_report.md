@@ -2,7 +2,7 @@
 
 - Planner: `LocalPlanner`
 - Steps: 13
-- Elapsed: 6.068s
+- Elapsed: 5.57s
 - Coverage: {'statements': 50, 'missed': 1, 'cover_pct': 98.0, 'missing_lines': [116], 'raw': 'order_processor.py      50      1    98%   116'}
 - Collected/Passed/Failed: 11/9/2
 - Bugs detected: ['Bug1_Percent_Coupon_Single_Item', 'Bug2_Member_Overwrites_Coupon']
