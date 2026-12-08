@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+*.log
+.DS_Store
+generated/*
+!generated/.gitkeep
+experiments/results/agent_local_run/__pycache__/

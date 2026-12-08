@@ -1,0 +1,24 @@
+{
+  "returncode": 0,
+  "passed": 11,
+  "failed": 0,
+  "errors": 0,
+  "collected": 11,
+  "coverage": {
+    "statements": 50,
+    "missed": 1,
+    "cover_pct": 98.0,
+    "missing_lines": [
+      116
+    ],
+    "raw": "order_processor.py      50      1    98%   116"
+  },
+  "failing_cases": [],
+  "name": "B2_manual_whitebox",
+  "elapsed_sec": 0.568,
+  "test_path": "D:\\桌面文件\\软件测试\\理论大作业\\baselines\\test_baseline_manual_whitebox.py",
+  "stdout_tail": "...........                                                              [100%]\n=============================== tests coverage ================================\n_______________ coverage: platform win32, python 3.12.5-final-0 _______________\n\nName                 Stmts   Miss  Cover   Missing\n--------------------------------------------------\norder_processor.py      50      1    98%   116\n--------------------------------------------------\nTOTAL                   50      1    98%\n11 passed in 0.05s\n",
+  "stderr_tail": "",
+  "bugs_detected": [],
+  "bug_detect_count": 0
+}
